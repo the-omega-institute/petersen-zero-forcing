@@ -1,0 +1,1992 @@
+===== boundary-100.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 8007 variables and 16397 clauses
+
+c finished parsing, read 15472340 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 14964 of 16397 clauses in core                            
+
+c 110352 of 202012 lemmas in core using 15543432 resolution steps
+
+c 0 RAT lemmas in core; 70626 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 6.412 seconds
+===== boundary-101.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 8093 variables and 16573 clauses
+
+c finished parsing, read 13973758 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 15075 of 16573 clauses in core                            
+
+c 113567 of 200819 lemmas in core using 16803285 resolution steps
+
+c 0 RAT lemmas in core; 67200 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 6.746 seconds
+===== boundary-102.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 8179 variables and 16749 clauses
+
+c finished parsing, read 21152328 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 15480 of 16749 clauses in core                            
+
+c 136846 of 247241 lemmas in core using 15836263 resolution steps
+
+c 0 RAT lemmas in core; 100613 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 7.770 seconds
+===== boundary-103.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 8265 variables and 16925 clauses
+
+c finished parsing, read 15806743 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 15690 of 16925 clauses in core                            
+
+c 119652 of 231685 lemmas in core using 17669200 resolution steps
+
+c 0 RAT lemmas in core; 83274 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 7.070 seconds
+===== boundary-104.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 8351 variables and 17101 clauses
+
+c finished parsing, read 21365937 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 15619 of 17101 clauses in core                            
+
+c 153211 of 267757 lemmas in core using 17211661 resolution steps
+
+c 0 RAT lemmas in core; 114761 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 9.501 seconds
+===== boundary-105.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 8437 variables and 17277 clauses
+
+c finished parsing, read 17237993 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 15887 of 17277 clauses in core                            
+
+c 141800 of 251167 lemmas in core using 15901504 resolution steps
+
+c 0 RAT lemmas in core; 85312 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 7.328 seconds
+===== boundary-106.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 8523 variables and 17453 clauses
+
+c finished parsing, read 18518069 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 16197 of 17453 clauses in core                            
+
+c 119468 of 243716 lemmas in core using 18307578 resolution steps
+
+c 0 RAT lemmas in core; 87933 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 7.781 seconds
+===== boundary-107.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 8609 variables and 17629 clauses
+
+c finished parsing, read 19944682 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 16225 of 17629 clauses in core                            
+
+c 138300 of 264681 lemmas in core using 16759893 resolution steps
+
+c 0 RAT lemmas in core; 88753 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 7.913 seconds
+===== boundary-108.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 8695 variables and 17805 clauses
+
+c finished parsing, read 17695469 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 16368 of 17805 clauses in core                            
+
+c 119400 of 227405 lemmas in core using 18529427 resolution steps
+
+c 0 RAT lemmas in core; 84364 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 7.695 seconds
+===== boundary-20.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 1223 variables and 2477 clauses
+
+c finished parsing, read 10707483 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 1498 of 2477 clauses in core                            
+
+c 164629 of 249557 lemmas in core using 6833132 resolution steps
+
+c 0 RAT lemmas in core; 99178 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 6.467 seconds
+===== boundary-21.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 1341 variables and 2717 clauses
+
+c finished parsing, read 8086290 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 1618 of 2717 clauses in core                            
+
+c 105789 of 185674 lemmas in core using 4218431 resolution steps
+
+c 0 RAT lemmas in core; 64582 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 3.600 seconds
+===== boundary-22.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 1459 variables and 2957 clauses
+
+c finished parsing, read 14798883 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 1812 of 2957 clauses in core                            
+
+c 208173 of 319983 lemmas in core using 8570406 resolution steps
+
+c 0 RAT lemmas in core; 138427 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 9.212 seconds
+===== boundary-23.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 1577 variables and 3197 clauses
+
+c finished parsing, read 11080563 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 1988 of 3197 clauses in core                            
+
+c 162000 of 244451 lemmas in core using 6148819 resolution steps
+
+c 0 RAT lemmas in core; 97547 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 5.446 seconds
+===== boundary-24.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 1695 variables and 3437 clauses
+
+c finished parsing, read 17088105 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 2110 of 3437 clauses in core                            
+
+c 217080 of 349071 lemmas in core using 9500792 resolution steps
+
+c 0 RAT lemmas in core; 160458 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 11.059 seconds
+===== boundary-25.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 1813 variables and 3677 clauses
+
+c finished parsing, read 11128877 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 2197 of 3677 clauses in core                            
+
+c 116947 of 227373 lemmas in core using 4800235 resolution steps
+
+c 0 RAT lemmas in core; 88773 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 4.954 seconds
+===== boundary-26.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 1931 variables and 3917 clauses
+
+c finished parsing, read 12812911 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 2288 of 3917 clauses in core                            
+
+c 145233 of 254722 lemmas in core using 6413716 resolution steps
+
+c 0 RAT lemmas in core; 111837 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 6.445 seconds
+===== boundary-27.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 2049 variables and 4157 clauses
+
+c finished parsing, read 22910259 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 2480 of 4157 clauses in core                            
+
+c 253552 of 472568 lemmas in core using 10243080 resolution steps
+
+c 0 RAT lemmas in core; 171213 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 11.396 seconds
+===== boundary-28.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 2167 variables and 4397 clauses
+
+c finished parsing, read 25883519 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 2670 of 4397 clauses in core                            
+
+c 242722 of 530561 lemmas in core using 9222008 resolution steps
+
+c 0 RAT lemmas in core; 132128 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 11.173 seconds
+===== boundary-29.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 2285 variables and 4637 clauses
+
+c finished parsing, read 20918793 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 2727 of 4637 clauses in core                            
+
+c 226822 of 417364 lemmas in core using 9808962 resolution steps
+
+c 0 RAT lemmas in core; 173521 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 11.050 seconds
+===== boundary-30.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 2403 variables and 4877 clauses
+
+c finished parsing, read 29631972 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 2982 of 4877 clauses in core                            
+
+c 306449 of 603877 lemmas in core using 13528914 resolution steps
+
+c 0 RAT lemmas in core; 190952 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 15.250 seconds
+===== boundary-31.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 2521 variables and 5117 clauses
+
+c finished parsing, read 28966738 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 2969 of 5117 clauses in core                            
+
+c 275261 of 579288 lemmas in core using 11444063 resolution steps
+
+c 0 RAT lemmas in core; 187308 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 14.764 seconds
+===== boundary-32.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 2159 variables and 4429 clauses
+
+c finished parsing, read 3385056 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 4011 of 4429 clauses in core                            
+
+c 61923 of 98088 lemmas in core using 2763650 resolution steps
+
+c 0 RAT lemmas in core; 23629 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 1.654 seconds
+===== boundary-33.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 2245 variables and 4605 clauses
+
+c finished parsing, read 3231212 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 4192 of 4605 clauses in core                            
+
+c 60401 of 92621 lemmas in core using 3009354 resolution steps
+
+c 0 RAT lemmas in core; 24387 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 1.546 seconds
+===== boundary-34.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 2331 variables and 4781 clauses
+
+c finished parsing, read 3421473 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 4380 of 4781 clauses in core                            
+
+c 61184 of 93531 lemmas in core using 2976529 resolution steps
+
+c 0 RAT lemmas in core; 27051 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 1.711 seconds
+===== boundary-35.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 2417 variables and 4957 clauses
+
+c finished parsing, read 2251358 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 4513 of 4957 clauses in core                            
+
+c 44825 of 66705 lemmas in core using 2094995 resolution steps
+
+c 0 RAT lemmas in core; 17407 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 1.107 seconds
+===== boundary-36.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 2503 variables and 5133 clauses
+
+c finished parsing, read 2826490 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 4652 of 5133 clauses in core                            
+
+c 52125 of 75173 lemmas in core using 2590300 resolution steps
+
+c 0 RAT lemmas in core; 24048 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 1.395 seconds
+===== boundary-37.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 2589 variables and 5309 clauses
+
+c finished parsing, read 3372124 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 4869 of 5309 clauses in core                            
+
+c 59259 of 87307 lemmas in core using 3131482 resolution steps
+
+c 0 RAT lemmas in core; 26601 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 1.680 seconds
+===== boundary-38.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 2675 variables and 5485 clauses
+
+c finished parsing, read 3752923 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 5043 of 5485 clauses in core                            
+
+c 58822 of 92773 lemmas in core using 3111961 resolution steps
+
+c 0 RAT lemmas in core; 28644 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 1.700 seconds
+===== boundary-39.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 2761 variables and 5661 clauses
+
+c finished parsing, read 3648730 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 5193 of 5661 clauses in core                            
+
+c 57029 of 88290 lemmas in core using 2941608 resolution steps
+
+c 0 RAT lemmas in core; 28698 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 1.718 seconds
+===== boundary-40.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 2847 variables and 5837 clauses
+
+c finished parsing, read 4194606 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 5328 of 5837 clauses in core                            
+
+c 62873 of 103365 lemmas in core using 3444502 resolution steps
+
+c 0 RAT lemmas in core; 27417 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 1.809 seconds
+===== boundary-41.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 2933 variables and 6013 clauses
+
+c finished parsing, read 3980155 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 5559 of 6013 clauses in core                            
+
+c 58366 of 92073 lemmas in core using 3485479 resolution steps
+
+c 0 RAT lemmas in core; 30321 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 1.767 seconds
+===== boundary-42.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 3019 variables and 6189 clauses
+
+c finished parsing, read 4710373 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 5684 of 6189 clauses in core                            
+
+c 71098 of 113331 lemmas in core using 4489029 resolution steps
+
+c 0 RAT lemmas in core; 30952 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 2.126 seconds
+===== boundary-43.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 3105 variables and 6365 clauses
+
+c finished parsing, read 3944070 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 5754 of 6365 clauses in core                            
+
+c 53394 of 85651 lemmas in core using 2984466 resolution steps
+
+c 0 RAT lemmas in core; 28377 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 1.569 seconds
+===== boundary-44.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 3191 variables and 6541 clauses
+
+c finished parsing, read 3759978 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 5962 of 6541 clauses in core                            
+
+c 55122 of 85284 lemmas in core using 3189896 resolution steps
+
+c 0 RAT lemmas in core; 28193 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 1.718 seconds
+===== boundary-45.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 3277 variables and 6717 clauses
+
+c finished parsing, read 3983031 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 6115 of 6717 clauses in core                            
+
+c 62004 of 94906 lemmas in core using 3974788 resolution steps
+
+c 0 RAT lemmas in core; 27572 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 1.886 seconds
+===== boundary-46.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 3363 variables and 6893 clauses
+
+c finished parsing, read 5464184 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 6316 of 6893 clauses in core                            
+
+c 66944 of 111252 lemmas in core using 4323283 resolution steps
+
+c 0 RAT lemmas in core; 36286 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 2.309 seconds
+===== boundary-47.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 3449 variables and 7069 clauses
+
+c finished parsing, read 4107931 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 6430 of 7069 clauses in core                            
+
+c 55542 of 88311 lemmas in core using 3584588 resolution steps
+
+c 0 RAT lemmas in core; 30179 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 1.819 seconds
+===== boundary-48.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 3535 variables and 7245 clauses
+
+c finished parsing, read 4385534 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 6621 of 7245 clauses in core                            
+
+c 62527 of 96637 lemmas in core using 4015100 resolution steps
+
+c 0 RAT lemmas in core; 29455 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 2.021 seconds
+===== boundary-49.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 3621 variables and 7421 clauses
+
+c finished parsing, read 4889990 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 6802 of 7421 clauses in core                            
+
+c 64213 of 101123 lemmas in core using 4179285 resolution steps
+
+c 0 RAT lemmas in core; 30398 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 2.087 seconds
+===== boundary-50.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 3707 variables and 7597 clauses
+
+c finished parsing, read 5245922 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 6958 of 7597 clauses in core                            
+
+c 65664 of 107737 lemmas in core using 4183626 resolution steps
+
+c 0 RAT lemmas in core; 32600 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 2.221 seconds
+===== boundary-51.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 3793 variables and 7773 clauses
+
+c WARNING: deleted clause on proof line 232957 does not occur: [0] -741 994 0
+
+c WARNING: deleted clause on proof line 232958 does not occur: [0] -824 994 0
+
+c WARNING: deleted clause on proof line 232959 does not occur: [0] -755 1008 0
+
+c WARNING: deleted clause on proof line 232960 does not occur: [0] -771 1024 0
+
+c WARNING: deleted clause on proof line 232961 does not occur: [0] -824 1077 0
+
+c WARNING: deleted clause on proof line 232962 does not occur: [0] -907 1077 0
+
+c WARNING: deleted clause on proof line 232963 does not occur: [0] -838 1091 0
+
+c WARNING: deleted clause on proof line 232964 does not occur: [0] -854 1107 0
+
+c WARNING: deleted clause on proof line 232965 does not occur: [0] -907 1160 0
+
+c WARNING: deleted clause on proof line 232966 does not occur: [0] -990 1160 0
+
+c WARNING: deleted clause on proof line 232967 does not occur: [0] -921 1174 0
+
+c WARNING: deleted clause on proof line 232968 does not occur: [0] -937 1190 0
+
+c WARNING: deleted clause on proof line 232969 does not occur: [0] -1073 1243 0
+
+c WARNING: deleted clause on proof line 232970 does not occur: [0] -990 1243 0
+
+c WARNING: deleted clause on proof line 232971 does not occur: [0] -1004 1257 0
+
+c WARNING: deleted clause on proof line 232972 does not occur: [0] -1020 1273 0
+
+c WARNING: deleted clause on proof line 232973 does not occur: [0] -1073 1326 0
+
+c WARNING: deleted clause on proof line 232974 does not occur: [0] -1156 1326 0
+
+c WARNING: deleted clause on proof line 232975 does not occur: [0] -1087 1340 0
+
+c WARNING: deleted clause on proof line 232976 does not occur: [0] -1103 1356 0
+
+c WARNING: deleted clause on proof line 232977 does not occur: [0] -1239 1409 0
+
+c WARNING: deleted clause on proof line 232978 does not occur: [0] -1156 1409 0
+
+c WARNING: deleted clause on proof line 232979 does not occur: [0] -1170 1423 0
+
+c WARNING: deleted clause on proof line 232980 does not occur: [0] -1186 1439 0
+
+c WARNING: wrong binary prefix, stop reading proof
+
+c finished parsing, read 6047127 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 7230 of 7773 clauses in core                            
+
+c 64973 of 115689 lemmas in core using 4410171 resolution steps
+
+c 0 RAT lemmas in core; 36950 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 2.312 seconds
+===== boundary-52.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 3879 variables and 7949 clauses
+
+c finished parsing, read 5739469 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 7310 of 7949 clauses in core                            
+
+c 70767 of 124837 lemmas in core using 5329521 resolution steps
+
+c 0 RAT lemmas in core; 33228 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 2.526 seconds
+===== boundary-53.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 3965 variables and 8125 clauses
+
+c finished parsing, read 5349279 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 7532 of 8125 clauses in core                            
+
+c 68834 of 114620 lemmas in core using 4977050 resolution steps
+
+c 0 RAT lemmas in core; 30142 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 2.308 seconds
+===== boundary-54.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 4051 variables and 8301 clauses
+
+c finished parsing, read 5988758 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 7638 of 8301 clauses in core                            
+
+c 69710 of 118029 lemmas in core using 5144523 resolution steps
+
+c 0 RAT lemmas in core; 36780 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 2.570 seconds
+===== boundary-55.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 4137 variables and 8477 clauses
+
+c finished parsing, read 7494960 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 7824 of 8477 clauses in core                            
+
+c 76397 of 160459 lemmas in core using 5589889 resolution steps
+
+c 0 RAT lemmas in core; 34511 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 2.898 seconds
+===== boundary-56.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 4223 variables and 8653 clauses
+
+c finished parsing, read 5613123 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 7849 of 8653 clauses in core                            
+
+c 72353 of 119180 lemmas in core using 5476969 resolution steps
+
+c 0 RAT lemmas in core; 33773 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 2.589 seconds
+===== boundary-57.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 4309 variables and 8829 clauses
+
+c finished parsing, read 6946567 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 8061 of 8829 clauses in core                            
+
+c 73954 of 133157 lemmas in core using 6444511 resolution steps
+
+c 0 RAT lemmas in core; 34067 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 2.750 seconds
+===== boundary-58.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 4395 variables and 9005 clauses
+
+c finished parsing, read 6967719 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 8221 of 9005 clauses in core                            
+
+c 77889 of 138658 lemmas in core using 6512521 resolution steps
+
+c 0 RAT lemmas in core; 40758 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 3.007 seconds
+===== boundary-59.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 4481 variables and 9181 clauses
+
+c finished parsing, read 6429056 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 8434 of 9181 clauses in core                            
+
+c 69978 of 123473 lemmas in core using 5657612 resolution steps
+
+c 0 RAT lemmas in core; 35784 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 2.682 seconds
+===== boundary-60.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 4567 variables and 9357 clauses
+
+c finished parsing, read 6957242 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 8508 of 9357 clauses in core                            
+
+c 69515 of 132904 lemmas in core using 5499020 resolution steps
+
+c 0 RAT lemmas in core; 35904 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 2.568 seconds
+===== boundary-61.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 4653 variables and 9533 clauses
+
+c finished parsing, read 7226260 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 8721 of 9533 clauses in core                            
+
+c 73764 of 132004 lemmas in core using 6113400 resolution steps
+
+c 0 RAT lemmas in core; 34128 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 2.896 seconds
+===== boundary-62.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 4739 variables and 9709 clauses
+
+c finished parsing, read 6873786 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 8834 of 9709 clauses in core                            
+
+c 79795 of 133528 lemmas in core using 6515891 resolution steps
+
+c 0 RAT lemmas in core; 39196 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 2.982 seconds
+===== boundary-63.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 4825 variables and 9885 clauses
+
+c finished parsing, read 9275580 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 9093 of 9885 clauses in core                            
+
+c 90710 of 170906 lemmas in core using 7145541 resolution steps
+
+c 0 RAT lemmas in core; 43980 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 3.437 seconds
+===== boundary-64.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 4911 variables and 10061 clauses
+
+c finished parsing, read 8122441 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 9191 of 10061 clauses in core                            
+
+c 87090 of 171513 lemmas in core using 8303121 resolution steps
+
+c 0 RAT lemmas in core; 40158 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 3.461 seconds
+===== boundary-65.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 4997 variables and 10237 clauses
+
+c finished parsing, read 7922048 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 9360 of 10237 clauses in core                            
+
+c 84870 of 145703 lemmas in core using 7607808 resolution steps
+
+c 0 RAT lemmas in core; 44263 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 3.558 seconds
+===== boundary-66.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 5083 variables and 10413 clauses
+
+c finished parsing, read 8486528 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 9553 of 10413 clauses in core                            
+
+c 89070 of 165046 lemmas in core using 9137993 resolution steps
+
+c 0 RAT lemmas in core; 41118 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 3.561 seconds
+===== boundary-67.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 5169 variables and 10589 clauses
+
+c finished parsing, read 7974979 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 9712 of 10589 clauses in core                            
+
+c 81648 of 143848 lemmas in core using 7367562 resolution steps
+
+c 0 RAT lemmas in core; 39315 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 3.300 seconds
+===== boundary-68.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 5255 variables and 10765 clauses
+
+c finished parsing, read 10321110 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 9955 of 10765 clauses in core                            
+
+c 85611 of 167305 lemmas in core using 8408725 resolution steps
+
+c 0 RAT lemmas in core; 50094 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 3.789 seconds
+===== boundary-69.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 5341 variables and 10941 clauses
+
+c finished parsing, read 9621169 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 10078 of 10941 clauses in core                            
+
+c 75553 of 141461 lemmas in core using 6523132 resolution steps
+
+c 0 RAT lemmas in core; 35361 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 3.087 seconds
+===== boundary-70.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 5427 variables and 11117 clauses
+
+c finished parsing, read 8501097 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 10218 of 11117 clauses in core                            
+
+c 86376 of 157827 lemmas in core using 9205686 resolution steps
+
+c 0 RAT lemmas in core; 47188 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 3.758 seconds
+===== boundary-71.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 5513 variables and 11293 clauses
+
+c WARNING: wrong binary prefix, stop reading proof
+
+c finished parsing, read 9917368 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 10319 of 11293 clauses in core                            
+
+c 83359 of 172799 lemmas in core using 8422529 resolution steps
+
+c 0 RAT lemmas in core; 42572 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 3.682 seconds
+===== boundary-72.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 5599 variables and 11469 clauses
+
+c finished parsing, read 9211085 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 10561 of 11469 clauses in core                            
+
+c 91651 of 166654 lemmas in core using 9582009 resolution steps
+
+c 0 RAT lemmas in core; 48989 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 4.040 seconds
+===== boundary-73.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 5685 variables and 11645 clauses
+
+c finished parsing, read 12424785 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 10789 of 11645 clauses in core                            
+
+c 99266 of 190257 lemmas in core using 8590030 resolution steps
+
+c 0 RAT lemmas in core; 56504 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 4.097 seconds
+===== boundary-74.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 5771 variables and 11821 clauses
+
+c finished parsing, read 10716718 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 10865 of 11821 clauses in core                            
+
+c 96159 of 172980 lemmas in core using 10066372 resolution steps
+
+c 0 RAT lemmas in core; 54065 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 4.348 seconds
+===== boundary-75.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 5857 variables and 11997 clauses
+
+c finished parsing, read 12799722 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 11110 of 11997 clauses in core                            
+
+c 105587 of 202705 lemmas in core using 9577704 resolution steps
+
+c 0 RAT lemmas in core; 50596 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 4.458 seconds
+===== boundary-76.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 5943 variables and 12173 clauses
+
+c finished parsing, read 12413941 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 11324 of 12173 clauses in core                            
+
+c 109728 of 197329 lemmas in core using 10151988 resolution steps
+
+c 0 RAT lemmas in core; 56786 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 4.824 seconds
+===== boundary-77.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 6029 variables and 12349 clauses
+
+c finished parsing, read 13338767 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 11343 of 12349 clauses in core                            
+
+c 107557 of 209614 lemmas in core using 8866625 resolution steps
+
+c 0 RAT lemmas in core; 55434 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 4.534 seconds
+===== boundary-78.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 6115 variables and 12525 clauses
+
+c finished parsing, read 12142171 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 11580 of 12525 clauses in core                            
+
+c 94792 of 182645 lemmas in core using 9678689 resolution steps
+
+c 0 RAT lemmas in core; 53373 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 4.407 seconds
+===== boundary-79.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 6201 variables and 12701 clauses
+
+c finished parsing, read 12251728 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 11658 of 12701 clauses in core                            
+
+c 108575 of 207530 lemmas in core using 10470597 resolution steps
+
+c 0 RAT lemmas in core; 53252 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 4.561 seconds
+===== boundary-80.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 6287 variables and 12877 clauses
+
+c finished parsing, read 11713951 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 11878 of 12877 clauses in core                            
+
+c 101474 of 185261 lemmas in core using 11338723 resolution steps
+
+c 0 RAT lemmas in core; 57467 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 4.904 seconds
+===== boundary-81.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 6373 variables and 13053 clauses
+
+c finished parsing, read 12897078 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 11966 of 13053 clauses in core                            
+
+c 106937 of 198135 lemmas in core using 10418810 resolution steps
+
+c 0 RAT lemmas in core; 54043 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 4.768 seconds
+===== boundary-82.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 6459 variables and 13229 clauses
+
+c finished parsing, read 11623291 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 12138 of 13229 clauses in core                            
+
+c 93777 of 173436 lemmas in core using 10932040 resolution steps
+
+c 0 RAT lemmas in core; 56886 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 4.538 seconds
+===== boundary-83.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 6545 variables and 13405 clauses
+
+c finished parsing, read 14555677 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 12444 of 13405 clauses in core                            
+
+c 124321 of 223401 lemmas in core using 11443167 resolution steps
+
+c 0 RAT lemmas in core; 71908 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 5.729 seconds
+===== boundary-84.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 6631 variables and 13581 clauses
+
+c finished parsing, read 12704827 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 12409 of 13581 clauses in core                            
+
+c 104342 of 201300 lemmas in core using 12143237 resolution steps
+
+c 0 RAT lemmas in core; 53626 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 5.135 seconds
+===== boundary-85.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 6717 variables and 13757 clauses
+
+c finished parsing, read 14950359 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 12737 of 13757 clauses in core                            
+
+c 124133 of 222400 lemmas in core using 12349624 resolution steps
+
+c 0 RAT lemmas in core; 67714 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 5.656 seconds
+===== boundary-86.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 6803 variables and 13933 clauses
+
+c finished parsing, read 14566405 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 12877 of 13933 clauses in core                            
+
+c 104075 of 200726 lemmas in core using 11801184 resolution steps
+
+c 0 RAT lemmas in core; 63559 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 5.524 seconds
+===== boundary-87.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 6889 variables and 14109 clauses
+
+c finished parsing, read 14305399 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 12926 of 14109 clauses in core                            
+
+c 117081 of 222344 lemmas in core using 11069111 resolution steps
+
+c 0 RAT lemmas in core; 64547 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 5.407 seconds
+===== boundary-88.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 6975 variables and 14285 clauses
+
+c WARNING: deleted clause on proof line 397491 does not occur: [0] -832 1307 0
+
+c WARNING: deleted clause on proof line 397492 does not occur: [0] -989 1464 0
+
+c WARNING: deleted clause on proof line 397493 does not occur: [0] -1146 1621 0
+
+c WARNING: deleted clause on proof line 397494 does not occur: [0] -1303 1778 0
+
+c WARNING: deleted clause on proof line 397495 does not occur: [0] -1460 1935 0
+
+c WARNING: deleted clause on proof line 397496 does not occur: [0] -100 5523 0
+
+c WARNING: deleted clause on proof line 397497 does not occur: [0] -51 5847 0
+
+c WARNING: deleted clause on proof line 397498 does not occur: [0] -6501 -47 0
+
+c WARNING: deleted clause on proof line 397499 does not occur: [0] -143 5919 0
+
+c WARNING: deleted clause on proof line 397500 does not occur: [0] -170 6119 0
+
+c WARNING: deleted clause on proof line 397501 does not occur: [0] -137 5847 0
+
+c WARNING: deleted clause on proof line 397502 does not occur: [0] -138 5847 0
+
+c WARNING: deleted clause on proof line 397503 does not occur: [0] -1 6155 0
+
+c WARNING: deleted clause on proof line 397504 does not occur: [0] -95 5487 0
+
+c WARNING: deleted clause on proof line 397505 does not occur: [0] -167 6119 0
+
+c WARNING: deleted clause on proof line 397506 does not occur: [0] -19 5587 0
+
+c WARNING: deleted clause on proof line 397507 does not occur: [0] -6835 -345 0
+
+c WARNING: deleted clause on proof line 397508 does not occur: [0] -266 6209 0
+
+c WARNING: deleted clause on proof line 397509 does not occur: [0] -6103 345 0
+
+c WARNING: wrong binary prefix, stop reading proof
+
+c finished parsing, read 15474278 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 12982 of 14285 clauses in core                            
+
+c 100577 of 197526 lemmas in core using 12751754 resolution steps
+
+c 0 RAT lemmas in core; 57131 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 5.478 seconds
+===== boundary-89.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 7061 variables and 14461 clauses
+
+c finished parsing, read 13317305 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 13268 of 14461 clauses in core                            
+
+c 98754 of 201378 lemmas in core using 11782537 resolution steps
+
+c 0 RAT lemmas in core; 52395 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 4.955 seconds
+===== boundary-90.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 7147 variables and 14637 clauses
+
+c finished parsing, read 13218043 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 13344 of 14637 clauses in core                            
+
+c 103578 of 202917 lemmas in core using 12919971 resolution steps
+
+c 0 RAT lemmas in core; 61489 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 6.622 seconds
+===== boundary-91.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 7233 variables and 14813 clauses
+
+c finished parsing, read 17083486 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 13627 of 14813 clauses in core                            
+
+c 130259 of 229655 lemmas in core using 13495208 resolution steps
+
+c 0 RAT lemmas in core; 82551 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 6.393 seconds
+===== boundary-92.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 7319 variables and 14989 clauses
+
+c finished parsing, read 14585887 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 13822 of 14989 clauses in core                            
+
+c 109958 of 200593 lemmas in core using 14750406 resolution steps
+
+c 0 RAT lemmas in core; 72904 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 6.097 seconds
+===== boundary-93.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 7405 variables and 15165 clauses
+
+c finished parsing, read 15283113 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 13874 of 15165 clauses in core                            
+
+c 122561 of 232985 lemmas in core using 13056040 resolution steps
+
+c 0 RAT lemmas in core; 68230 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 6.089 seconds
+===== boundary-94.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 7491 variables and 15341 clauses
+
+c finished parsing, read 13697032 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 14037 of 15341 clauses in core                            
+
+c 110912 of 208415 lemmas in core using 15006504 resolution steps
+
+c 0 RAT lemmas in core; 65846 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 6.054 seconds
+===== boundary-95.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 7577 variables and 15517 clauses
+
+c finished parsing, read 19014654 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 14263 of 15517 clauses in core                            
+
+c 134386 of 237417 lemmas in core using 14531873 resolution steps
+
+c 0 RAT lemmas in core; 93949 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 7.078 seconds
+===== boundary-96.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 7663 variables and 15693 clauses
+
+c finished parsing, read 21437512 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 14493 of 15693 clauses in core                            
+
+c 136058 of 249866 lemmas in core using 15742870 resolution steps
+
+c 0 RAT lemmas in core; 85874 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 7.318 seconds
+===== boundary-97.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 7749 variables and 15869 clauses
+
+c finished parsing, read 14870698 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 14628 of 15869 clauses in core                            
+
+c 114991 of 202471 lemmas in core using 15127387 resolution steps
+
+c 0 RAT lemmas in core; 78966 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 6.568 seconds
+===== boundary-98.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 7835 variables and 16045 clauses
+
+c finished parsing, read 16579534 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 14691 of 16045 clauses in core                            
+
+c 118799 of 238460 lemmas in core using 17133569 resolution steps
+
+c 0 RAT lemmas in core; 82380 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 6.976 seconds
+===== boundary-99.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 7921 variables and 16221 clauses
+
+c finished parsing, read 18918863 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 15025 of 16221 clauses in core                            
+
+c 134446 of 250630 lemmas in core using 13806232 resolution steps
+
+c 0 RAT lemmas in core; 85360 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 7.052 seconds
+===== fort-10.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 99 variables and 342 clauses
+
+c finished parsing, read 2940 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 181 of 342 clauses in core                            
+
+c 185 of 297 lemmas in core using 5078 resolution steps
+
+c 0 RAT lemmas in core; 5 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 0.033 seconds
+===== fort-11.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 122 variables and 615 clauses
+
+c finished parsing, read 22388 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 265 of 615 clauses in core                            
+
+c 1045 of 1296 lemmas in core using 34402 resolution steps
+
+c 0 RAT lemmas in core; 89 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 0.036 seconds
+===== fort-12.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 123 variables and 341 clauses
+
+c finished parsing, read 4170 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 214 of 341 clauses in core                            
+
+c 244 of 397 lemmas in core using 8714 resolution steps
+
+c 0 RAT lemmas in core; 16 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 0.034 seconds
+===== fort-13.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 163 variables and 1400 clauses
+
+c finished parsing, read 228034 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 421 of 1400 clauses in core                            
+
+c 5815 of 7741 lemmas in core using 195527 resolution steps
+
+c 0 RAT lemmas in core; 626 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 0.108 seconds
+===== fort-14.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 179 variables and 1571 clauses
+
+c finished parsing, read 319357 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 487 of 1571 clauses in core                            
+
+c 9782 of 12112 lemmas in core using 299828 resolution steps
+
+c 0 RAT lemmas in core; 1047 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 0.138 seconds
+===== fort-15.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 210 variables and 2948 clauses
+
+c finished parsing, read 1122316 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 751 of 2948 clauses in core                            
+
+c 31047 of 39600 lemmas in core using 838828 resolution steps
+
+c 0 RAT lemmas in core; 3982 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 0.505 seconds
+===== fort-16.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 211 variables and 2313 clauses
+
+c finished parsing, read 666642 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 614 of 2313 clauses in core                            
+
+c 16813 of 20231 lemmas in core using 533338 resolution steps
+
+c 0 RAT lemmas in core; 2967 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 0.224 seconds
+===== fort-17.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 246 variables and 5398 clauses
+
+c finished parsing, read 3299428 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 1161 of 5398 clauses in core                            
+
+c 72776 of 93895 lemmas in core using 2027789 resolution steps
+
+c 0 RAT lemmas in core; 13924 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 1.323 seconds
+===== fort-18.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 283 variables and 9149 clauses
+
+c finished parsing, read 13435233 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 1911 of 9149 clauses in core                            
+
+c 317813 of 368233 lemmas in core using 8232805 resolution steps
+
+c 0 RAT lemmas in core; 48435 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 7.402 seconds
+===== fort-19.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 303 variables and 12738 clauses
+
+c finished parsing, read 23226754 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 2484 of 12738 clauses in core                            
+
+c 478381 of 597466 lemmas in core using 12159791 resolution steps
+
+c 0 RAT lemmas in core; 80591 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 15.237 seconds
+===== fort-9.log =====
+
+c turning on binary mode checking
+
+c parsing input formula with 87 variables and 272 clauses
+
+c finished parsing, read 1902 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 157 of 272 clauses in core                            
+
+c 148 of 232 lemmas in core using 4016 resolution steps
+
+c 0 RAT lemmas in core; 14 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 0.032 seconds

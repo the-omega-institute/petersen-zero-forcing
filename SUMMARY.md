@@ -1,6 +1,6 @@
 # Joint preprint prepared for Arnav
 
-The 12-page preprint **Sharp zero forcing numbers for the generalized Petersen
+The 13-page preprint **Sharp zero forcing numbers for the generalized Petersen
 graphs P(n,3) and P(n,4)** is prepared on the local branch `arxiv-preprint`.
 The authors are **Arnav Krishnan, Haobo Ma, Wenlin Zhang**, in alphabetical order.
 Nothing has been pushed, emailed, or submitted.
@@ -8,8 +8,8 @@ Nothing has been pushed, emailed, or submitted.
 ## Deliverables
 
 - `arxiv/main.tex`: standard `amsart`, standard packages, self-contained bibliography.
-- `arxiv/arxiv-source.tar.gz`: submission source archive containing only `main.tex`.
-- `arxiv/preprint.pdf`: cleanly compiled, visually checked 12-page manuscript.
+- `arxiv/arxiv-source.tar.gz`: submission source archive containing `main.tex` and six ancillary checker/provenance files.
+- `arxiv/preprint.pdf`: cleanly compiled, visually checked 13-page manuscript.
 - `arxiv/README.md`: build instructions and submission handoff.
 - `arxiv/VERIFICATION.md`: claim provenance and the precise scope of checks.
 - `arxiv/checks/`: two small k=3 verification programs and compact result records.
@@ -24,7 +24,8 @@ final PDF page was rendered and inspected, and all fonts are embedded.
 1. The sharp equalities Z(P(n,3))=8 for all n>=13 and Z(P(n,4))=10 for all n>=18.
 2. All smaller admissible values: k=3 at n=7..12 gives 6,6,6,8,7,7;
    k=4 at n=9..17 gives 6,6,7,6,8,8,9,8,9. The k=3 values are credited to
-   Krishnan's prior Table 1 and independently rechecked here.
+   Bjorkman et al. for n=7..11 and Krishnan for the n=12 correction, and
+   independently rechecked here.
 3. A shared first-forcing-sources lemma and a complete cyclic empty-column
    deletion proof, followed by the k=3 boundary identity, slot bounds, gap
    enumeration, exceptional supports, and n=13 fort obstruction.
@@ -32,11 +33,13 @@ final PDF page was rendered and inspected, and all fonts are embedded.
    encoding justification, and complete small-case forcing sequences.
 5. Direct credit to Krishnan's Proposition 4 for the k=3 upper bound and
    Conjecture 5 for the settled question. The general 2k+2 bound is attributed
-   to Rashidi, Shajareh Poursalavati, and Tavakkoli. No separate k=4 conjecture
+   to Alameda et al. (2018), with another proof by Rashidi, Shajareh
+   Poursalavati, and Tavakkoli (2020). No separate k=4 conjecture
    is attributed to Krishnan.
 6. A precise verification statement: k=3 has the existing Lean formalization;
    k=4 has the checked DRAT proof package. The k=4 Lean formalization is still
-   to be completed. No fresh Lean build or full DRAT replay is claimed.
+   to be completed. The referee revision freshly replayed all 100 DRAT proofs. No fresh Lean
+   build or final-theorem axiom audit is claimed.
 7. A short structural-lower-bound remark, explicitly future work, and data/code
    availability links to the public joint repository, its full certificate
    release, and the revision-pinned Lean source. The AI-use statement covers
@@ -63,11 +66,12 @@ Fresh k=4 checks regenerate and byte-compare all 100 formulas and validate
 33,396 forts, 22 forcing witnesses, the uniform construction, and the deletion
 identities. The nine printed forcing sequences match the checked data exactly.
 The full certificate archive matches the public release digest, and all 100
-archived DRAT success logs were checked. The historical Lean build success
-and the unchanged graph sources at the cited revision were also confirmed.
+DRAT certificates were replayed from a fresh extraction. The exact historical
+Lean CI current-job record and 45 source/configuration identities across the
+proof head, CI merge, and cited revision were also confirmed.
 
 All task computation was serial, with no agents or parallel workers. The largest
-measured computational RSS was **62,914,560 bytes (60 MiB)**, below 2 GB.
+measured computational RSS was **175,947,776 bytes (sampled process-tree RSS during certificate replay)**, below 2 GB.
 No Lean execution or upstream modification was needed.
 
 ## Open items for Arnav before submission
@@ -91,3 +95,10 @@ No Lean execution or upstream modification was needed.
 
 The only remaining research extensions named in the paper are the structural
 k=4 lower bound and the k=4 Lean formalization; neither is claimed as completed.
+
+## Referee revision disposition
+
+See `CHANGES-referee.md`. Attribution and artifact-identification changes are
+applied and the release replay passed. The requested final-theorem
+`#print axioms` output remains unavailable; the paper states that limitation
+and the ancillary provenance record gives the exact query to obtain it.

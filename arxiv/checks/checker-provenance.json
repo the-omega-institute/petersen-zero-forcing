@@ -1,0 +1,8 @@
+{
+  "repository": "https://github.com/the-omega-institute/petersen-zero-forcing",
+  "revision": "1185c86e22634f0b427cb6db40cc93b39ae26680",
+  "repository_path": "arxiv/checks/check_k3.c",
+  "archive_path": "anc/check_k3.c",
+  "sha256": "25e4d7e84fcfcbdd17f45db88af05552dc728afd91fcb00dbba507773719a07a",
+  "publication_status": "Local manuscript branch; included in source archive; not pushed by this task."
+}

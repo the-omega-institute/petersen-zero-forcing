@@ -1,17 +1,33 @@
 {
   "archive_members": [
-    "main.tex"
+    "main.tex",
+    "anc/check_k3.c",
+    "anc/k3-check.log",
+    "anc/checker-provenance.json",
+    "anc/lean-provenance.md",
+    "anc/lean-source-correspondence.json",
+    "anc/lean-historical-current-excerpt.log"
   ],
-  "main_tex_sha256": "cd694ddbdd54b3bb79a69397e7d6036613ea768c1f57010e1ef2d22e10d47cd9",
-  "archive_sha256": "bb7eada62ddb10ed9f91b5a92cb4625f774e57071f6b75f934be59b36e5c6375",
-  "pdf_sha256": "4e357005e2c96506f22436a6ee70d7992becc4ba6f2658ca9f42c77fe40f89f0",
-  "pdf_text_sha256": "8a3986701bb67c209dfe4105555eb5f97457056a79f8f9d13f15c8eb13d46529",
-  "pages": 12,
+  "archive_member_sha256": {
+    "main.tex": "a8db0968df176c0f82d2da63f2c9b102c192ccce792197bc986b4bbf6dd303b8",
+    "anc/check_k3.c": "25e4d7e84fcfcbdd17f45db88af05552dc728afd91fcb00dbba507773719a07a",
+    "anc/k3-check.log": "46dc37acfefe1c70b729140cbd7e2032cf8369cd79659e25551751004ae73771",
+    "anc/checker-provenance.json": "f0fbb8a6fbde1f896485fee12e29f99e3222824440edefceadf80c798db04bca",
+    "anc/lean-provenance.md": "6f0aa69d79989d98b812d8fe558d2561bf7fa0db60b9082e00eecedc047af02f",
+    "anc/lean-source-correspondence.json": "e71661111b9450b001c19ffe232f8fb7efb3e01a70e6b1ee5401110f0f5fcc6f",
+    "anc/lean-historical-current-excerpt.log": "afe3b728ce6af810c2ee25cdaae44f7797f6115f8c544ae9124dea8a88346301"
+  },
+  "extracted_c_checker_output_matches": true,
+  "main_tex_sha256": "a8db0968df176c0f82d2da63f2c9b102c192ccce792197bc986b4bbf6dd303b8",
+  "archive_sha256": "3c07cd13f21a2d05bf4a3a34ca04c5860a25d2f7821cd64493dc9001a76775f7",
+  "pdf_sha256": "48fd5bea954acc0c767354d3aa8528fa1863fe5324fc87614960e2eb9a051a0e",
+  "pdf_text_sha256": "97f34a95b3ad962883c23a90a646e308240000ab9832b7a7bfb7c59a1c78e985",
+  "pages": 13,
   "pdflatex_passes": 3,
   "final_log_warnings_or_bad_boxes": [],
   "isolated_extraction_compiled": true,
   "shell_escape": false,
   "parallel_jobs": 1,
-  "peak_child_rss_bytes": 33308672,
+  "peak_child_rss_bytes": 58638336,
   "engine": "pdfTeX 3.141592653-2.6-1.40.29 (TeX Live 2026)"
 }

@@ -1,0 +1,293 @@
+{
+  "pinned_revision": "7ee4c64c220445cb8c8a3c304466dc47d39522a3",
+  "proof_head_revision": "d0e27e959c167a5062b840f1ca34846969252065",
+  "ci_merge_revision": "5c70227110e9a197921571e05bca5b4fe2668aa7",
+  "files": {
+    "D5/S3/Combinatorics/GeneralizedPetersen/ZeroForcingThree.lean": {
+      "pinned_blob": "2237a60a648216c0b0979d75021f89a2caa229ae",
+      "proof_head_blob": "2237a60a648216c0b0979d75021f89a2caa229ae",
+      "ci_merge_blob": "2237a60a648216c0b0979d75021f89a2caa229ae",
+      "all_equal": true
+    },
+    "D5/S3/Combinatorics/GeneralizedPetersen/ZeroForcingThreeFinite.lean": {
+      "pinned_blob": "6d5979f267996cda08a85bf21802f8a799abf76f",
+      "proof_head_blob": "6d5979f267996cda08a85bf21802f8a799abf76f",
+      "ci_merge_blob": "6d5979f267996cda08a85bf21802f8a799abf76f",
+      "all_equal": true
+    },
+    "D5/S3/Combinatorics/GeneralizedPetersen/ParityRefutation.lean": {
+      "pinned_blob": "579f60ed692c3feb863cfdbf97b21270cc5e1226",
+      "proof_head_blob": "579f60ed692c3feb863cfdbf97b21270cc5e1226",
+      "ci_merge_blob": "579f60ed692c3feb863cfdbf97b21270cc5e1226",
+      "all_equal": true
+    },
+    "D5/S3/StatisticalMechanics/HardCore/IndependentPartitionDeletion.lean": {
+      "pinned_blob": "cd28eb994cd1ca1ca3851f21ee935ad7fd0911ce",
+      "proof_head_blob": "cd28eb994cd1ca1ca3851f21ee935ad7fd0911ce",
+      "ci_merge_blob": "cd28eb994cd1ca1ca3851f21ee935ad7fd0911ce",
+      "all_equal": true
+    },
+    "D5/S3/Combinatorics/GeneralizedPetersen/ZeroForcingThreeFiniteCore.lean": {
+      "pinned_blob": "7cec1fbb2edb1fef8d175379bedeaf57db1ac449",
+      "proof_head_blob": "7cec1fbb2edb1fef8d175379bedeaf57db1ac449",
+      "ci_merge_blob": "7cec1fbb2edb1fef8d175379bedeaf57db1ac449",
+      "all_equal": true
+    },
+    "D5/S3/Combinatorics/GeneralizedPetersen/ZeroForcingThreeFiniteRotation.lean": {
+      "pinned_blob": "3f5935a77ef0399893b4ad38e2ddf8271e290316",
+      "proof_head_blob": "3f5935a77ef0399893b4ad38e2ddf8271e290316",
+      "ci_merge_blob": "3f5935a77ef0399893b4ad38e2ddf8271e290316",
+      "all_equal": true
+    },
+    "D5/S3/Combinatorics/GeneralizedPetersen/ZeroForcingThreeFortData1.lean": {
+      "pinned_blob": "ed42454d1cf9336838e651db931580b54adbd707",
+      "proof_head_blob": "ed42454d1cf9336838e651db931580b54adbd707",
+      "ci_merge_blob": "ed42454d1cf9336838e651db931580b54adbd707",
+      "all_equal": true
+    },
+    "D5/S3/Combinatorics/GeneralizedPetersen/ZeroForcingThreeFortData2.lean": {
+      "pinned_blob": "11bbdb86b99039cd2c947b365418a0145943082b",
+      "proof_head_blob": "11bbdb86b99039cd2c947b365418a0145943082b",
+      "ci_merge_blob": "11bbdb86b99039cd2c947b365418a0145943082b",
+      "all_equal": true
+    },
+    "D5/S3/Combinatorics/GeneralizedPetersen/ZeroForcingThreeFortData3.lean": {
+      "pinned_blob": "51cde8e03ed34f055e81a54da936ff004fb491be",
+      "proof_head_blob": "51cde8e03ed34f055e81a54da936ff004fb491be",
+      "ci_merge_blob": "51cde8e03ed34f055e81a54da936ff004fb491be",
+      "all_equal": true
+    },
+    "D5/S3/Combinatorics/GeneralizedPetersen/ZeroForcingThreeFortData4.lean": {
+      "pinned_blob": "71f8328e10eae074be4101fc47fb3ec59519320c",
+      "proof_head_blob": "71f8328e10eae074be4101fc47fb3ec59519320c",
+      "ci_merge_blob": "71f8328e10eae074be4101fc47fb3ec59519320c",
+      "all_equal": true
+    },
+    "D5/S3/Combinatorics/GeneralizedPetersen/ZeroForcingThreeFortData5.lean": {
+      "pinned_blob": "197b719d1fd67b59754872842a3917fee68f9e5b",
+      "proof_head_blob": "197b719d1fd67b59754872842a3917fee68f9e5b",
+      "ci_merge_blob": "197b719d1fd67b59754872842a3917fee68f9e5b",
+      "all_equal": true
+    },
+    "D5/S3/Combinatorics/GeneralizedPetersen/ZeroForcingThreeFortData6.lean": {
+      "pinned_blob": "7860f7a4e8064f4c2d071f340dcde9a93d0bf15f",
+      "proof_head_blob": "7860f7a4e8064f4c2d071f340dcde9a93d0bf15f",
+      "ci_merge_blob": "7860f7a4e8064f4c2d071f340dcde9a93d0bf15f",
+      "all_equal": true
+    },
+    "D5/S3/Combinatorics/GeneralizedPetersen/ZeroForcingThreeBoundary.lean": {
+      "pinned_blob": "c5f94cda382be4dffc68dde0302bd5b767765122",
+      "proof_head_blob": "c5f94cda382be4dffc68dde0302bd5b767765122",
+      "ci_merge_blob": "c5f94cda382be4dffc68dde0302bd5b767765122",
+      "all_equal": true
+    },
+    "D5/S3/Combinatorics/GeneralizedPetersen/ZeroForcingThreeShiftCore.lean": {
+      "pinned_blob": "91cb4448ea50f37c5cc3d702e0e710ae2c828b2b",
+      "proof_head_blob": "91cb4448ea50f37c5cc3d702e0e710ae2c828b2b",
+      "ci_merge_blob": "91cb4448ea50f37c5cc3d702e0e710ae2c828b2b",
+      "all_equal": true
+    },
+    "D5/S3/Combinatorics/GeneralizedPetersen/ZeroForcingThreeTenBoundary.lean": {
+      "pinned_blob": "d2c37053612a9aeadcaf6f6b7ce78aebdce11b49",
+      "proof_head_blob": "d2c37053612a9aeadcaf6f6b7ce78aebdce11b49",
+      "ci_merge_blob": "d2c37053612a9aeadcaf6f6b7ce78aebdce11b49",
+      "all_equal": true
+    },
+    "D5/S3/Combinatorics/GeneralizedPetersen/ZeroForcingThreeGapRootSupport.lean": {
+      "pinned_blob": "15b9eea70a29e50e4a89b8eb6244741625632417",
+      "proof_head_blob": "15b9eea70a29e50e4a89b8eb6244741625632417",
+      "ci_merge_blob": "15b9eea70a29e50e4a89b8eb6244741625632417",
+      "all_equal": true
+    },
+    "D5/S3/Combinatorics/GeneralizedPetersen/ZeroForcingThreeGapLong.lean": {
+      "pinned_blob": "cfd16d4b7ec77fccf1ebc5af2a3266f2b891296e",
+      "proof_head_blob": "cfd16d4b7ec77fccf1ebc5af2a3266f2b891296e",
+      "ci_merge_blob": "cfd16d4b7ec77fccf1ebc5af2a3266f2b891296e",
+      "all_equal": true
+    },
+    "D5/S3/Combinatorics/GeneralizedPetersen/ZeroForcingThreeGapMaskBridge.lean": {
+      "pinned_blob": "223e0b6f4a6993c2a13e7aa0ca12d84856e3c385",
+      "proof_head_blob": "223e0b6f4a6993c2a13e7aa0ca12d84856e3c385",
+      "ci_merge_blob": "223e0b6f4a6993c2a13e7aa0ca12d84856e3c385",
+      "all_equal": true
+    },
+    "D5/S3/Combinatorics/GeneralizedPetersen/ZeroForcingThreeRequests.lean": {
+      "pinned_blob": "4d9e69c9e8bb4b514f8d518cbbfdb73542eb9dff",
+      "proof_head_blob": "4d9e69c9e8bb4b514f8d518cbbfdb73542eb9dff",
+      "ci_merge_blob": "4d9e69c9e8bb4b514f8d518cbbfdb73542eb9dff",
+      "all_equal": true
+    },
+    "D5/S3/Combinatorics/GeneralizedPetersen/ZeroForcingThreeGapCompute.lean": {
+      "pinned_blob": "84149ede38b29fad8c6875cfe57f80dd54a80126",
+      "proof_head_blob": "84149ede38b29fad8c6875cfe57f80dd54a80126",
+      "ci_merge_blob": "84149ede38b29fad8c6875cfe57f80dd54a80126",
+      "all_equal": true
+    },
+    "D5/S3/Combinatorics/GeneralizedPetersen/ZeroForcingThreeGapData56A.lean": {
+      "pinned_blob": "d0941d02849716f607a5651bfebe66d74b3f76fb",
+      "proof_head_blob": "d0941d02849716f607a5651bfebe66d74b3f76fb",
+      "ci_merge_blob": "d0941d02849716f607a5651bfebe66d74b3f76fb",
+      "all_equal": true
+    },
+    "D5/S3/Combinatorics/GeneralizedPetersen/ZeroForcingThreeGapData56B.lean": {
+      "pinned_blob": "55b3d71b11c42fd762376d8209e1d89cfec7f390",
+      "proof_head_blob": "55b3d71b11c42fd762376d8209e1d89cfec7f390",
+      "ci_merge_blob": "55b3d71b11c42fd762376d8209e1d89cfec7f390",
+      "all_equal": true
+    },
+    "D5/S3/Combinatorics/GeneralizedPetersen/ZeroForcingThreeGapData7A.lean": {
+      "pinned_blob": "a967dd9c81b2d38d3f5bb08537cbf69054bdaa5f",
+      "proof_head_blob": "a967dd9c81b2d38d3f5bb08537cbf69054bdaa5f",
+      "ci_merge_blob": "a967dd9c81b2d38d3f5bb08537cbf69054bdaa5f",
+      "all_equal": true
+    },
+    "D5/S3/Combinatorics/GeneralizedPetersen/ZeroForcingThreeGapData7B.lean": {
+      "pinned_blob": "c601af91c2b55c0bb84a4a1ee5befa36a8ed5811",
+      "proof_head_blob": "c601af91c2b55c0bb84a4a1ee5befa36a8ed5811",
+      "ci_merge_blob": "c601af91c2b55c0bb84a4a1ee5befa36a8ed5811",
+      "all_equal": true
+    },
+    "D5/S3/Combinatorics/GeneralizedPetersen/ZeroForcingThreeGapData8A.lean": {
+      "pinned_blob": "2f78ea5989f59120fc01b79e17f5b63067806754",
+      "proof_head_blob": "2f78ea5989f59120fc01b79e17f5b63067806754",
+      "ci_merge_blob": "2f78ea5989f59120fc01b79e17f5b63067806754",
+      "all_equal": true
+    },
+    "D5/S3/Combinatorics/GeneralizedPetersen/ZeroForcingThreeGapData8B.lean": {
+      "pinned_blob": "cd7840d645f55e15bab4fe8d7e09d0cace5f3cc8",
+      "proof_head_blob": "cd7840d645f55e15bab4fe8d7e09d0cace5f3cc8",
+      "ci_merge_blob": "cd7840d645f55e15bab4fe8d7e09d0cace5f3cc8",
+      "all_equal": true
+    },
+    "D5/S3/Combinatorics/GeneralizedPetersen/ZeroForcingThreeGapData8C.lean": {
+      "pinned_blob": "298126e3a340d2390513f21d56df27cb3ca4c1e8",
+      "proof_head_blob": "298126e3a340d2390513f21d56df27cb3ca4c1e8",
+      "ci_merge_blob": "298126e3a340d2390513f21d56df27cb3ca4c1e8",
+      "all_equal": true
+    },
+    "D5/S3/Combinatorics/GeneralizedPetersen/ZeroForcingThreeGapExact.lean": {
+      "pinned_blob": "43be35a9017e0fda02d7a5bea2212cbf70e641b5",
+      "proof_head_blob": "43be35a9017e0fda02d7a5bea2212cbf70e641b5",
+      "ci_merge_blob": "43be35a9017e0fda02d7a5bea2212cbf70e641b5",
+      "all_equal": true
+    },
+    "D5/S3/Combinatorics/GeneralizedPetersen/ZeroForcingThreeGapCover6G0.lean": {
+      "pinned_blob": "23b7b74e8ba1159065ca51ec3fdfdbc04d9cc6d7",
+      "proof_head_blob": "23b7b74e8ba1159065ca51ec3fdfdbc04d9cc6d7",
+      "ci_merge_blob": "23b7b74e8ba1159065ca51ec3fdfdbc04d9cc6d7",
+      "all_equal": true
+    },
+    "D5/S3/Combinatorics/GeneralizedPetersen/ZeroForcingThreeGapCover7AG0.lean": {
+      "pinned_blob": "41b5efe4704ff5e713b30c6ba0295b84d1c4217f",
+      "proof_head_blob": "41b5efe4704ff5e713b30c6ba0295b84d1c4217f",
+      "ci_merge_blob": "41b5efe4704ff5e713b30c6ba0295b84d1c4217f",
+      "all_equal": true
+    },
+    "D5/S3/Combinatorics/GeneralizedPetersen/ZeroForcingThreeGapCover7AG1.lean": {
+      "pinned_blob": "178a28bbd795a08949ae9363094942260d204906",
+      "proof_head_blob": "178a28bbd795a08949ae9363094942260d204906",
+      "ci_merge_blob": "178a28bbd795a08949ae9363094942260d204906",
+      "all_equal": true
+    },
+    "D5/S3/Combinatorics/GeneralizedPetersen/ZeroForcingThreeGapCover7AG2.lean": {
+      "pinned_blob": "447231846208bee1d39d38df009072171b80f6fc",
+      "proof_head_blob": "447231846208bee1d39d38df009072171b80f6fc",
+      "ci_merge_blob": "447231846208bee1d39d38df009072171b80f6fc",
+      "all_equal": true
+    },
+    "D5/S3/Combinatorics/GeneralizedPetersen/ZeroForcingThreeGapCover7BG0.lean": {
+      "pinned_blob": "d5d7522e356d6cd8ed57487a4a7cc06da109c8ab",
+      "proof_head_blob": "d5d7522e356d6cd8ed57487a4a7cc06da109c8ab",
+      "ci_merge_blob": "d5d7522e356d6cd8ed57487a4a7cc06da109c8ab",
+      "all_equal": true
+    },
+    "D5/S3/Combinatorics/GeneralizedPetersen/ZeroForcingThreeGapCover7BG1.lean": {
+      "pinned_blob": "33a51dd5ab4b56d52185570693ee7717cba10792",
+      "proof_head_blob": "33a51dd5ab4b56d52185570693ee7717cba10792",
+      "ci_merge_blob": "33a51dd5ab4b56d52185570693ee7717cba10792",
+      "all_equal": true
+    },
+    "D5/S3/Combinatorics/GeneralizedPetersen/ZeroForcingThreeGapCover7BG2.lean": {
+      "pinned_blob": "a502d04b22164b3fcada4ed0dc2ae16cd83dc8f3",
+      "proof_head_blob": "a502d04b22164b3fcada4ed0dc2ae16cd83dc8f3",
+      "ci_merge_blob": "a502d04b22164b3fcada4ed0dc2ae16cd83dc8f3",
+      "all_equal": true
+    },
+    "D5/S3/Combinatorics/GeneralizedPetersen/ZeroForcingThreeGapCover8G0.lean": {
+      "pinned_blob": "8bac91e5d5371fc2a3c19093429a971d30e29300",
+      "proof_head_blob": "8bac91e5d5371fc2a3c19093429a971d30e29300",
+      "ci_merge_blob": "8bac91e5d5371fc2a3c19093429a971d30e29300",
+      "all_equal": true
+    },
+    "D5/S3/Combinatorics/GeneralizedPetersen/ZeroForcingThreeGapCover8G1.lean": {
+      "pinned_blob": "f3ee6ef4ef74ea8eb902cb8d42e22c7eacf2b548",
+      "proof_head_blob": "f3ee6ef4ef74ea8eb902cb8d42e22c7eacf2b548",
+      "ci_merge_blob": "f3ee6ef4ef74ea8eb902cb8d42e22c7eacf2b548",
+      "all_equal": true
+    },
+    "D5/S3/Combinatorics/GeneralizedPetersen/ZeroForcingThreeGapCover8G2.lean": {
+      "pinned_blob": "c497c2293ea52562bb42f29d62226435b697d06b",
+      "proof_head_blob": "c497c2293ea52562bb42f29d62226435b697d06b",
+      "ci_merge_blob": "c497c2293ea52562bb42f29d62226435b697d06b",
+      "all_equal": true
+    },
+    "D5/S3/Combinatorics/GeneralizedPetersen/ZeroForcingThreeGapCover8G3.lean": {
+      "pinned_blob": "699d1a1199a81e6dbdd80d2f32cc185752f9c95d",
+      "proof_head_blob": "699d1a1199a81e6dbdd80d2f32cc185752f9c95d",
+      "ci_merge_blob": "699d1a1199a81e6dbdd80d2f32cc185752f9c95d",
+      "all_equal": true
+    },
+    "D5/S3/Combinatorics/GeneralizedPetersen/ZeroForcingThreeGapCover8G4.lean": {
+      "pinned_blob": "be1ad92d963429f487ecd543ef0efe98b298078b",
+      "proof_head_blob": "be1ad92d963429f487ecd543ef0efe98b298078b",
+      "ci_merge_blob": "be1ad92d963429f487ecd543ef0efe98b298078b",
+      "all_equal": true
+    },
+    "D5/S3/Combinatorics/GeneralizedPetersen/ZeroForcingThreeGapCover8G5.lean": {
+      "pinned_blob": "28e85b3dcfc5edfebc13d28cf632fd04fd5ead29",
+      "proof_head_blob": "28e85b3dcfc5edfebc13d28cf632fd04fd5ead29",
+      "ci_merge_blob": "28e85b3dcfc5edfebc13d28cf632fd04fd5ead29",
+      "all_equal": true
+    },
+    "D5/S3/Combinatorics/GeneralizedPetersen/ZeroForcingThreeGapCover8G6.lean": {
+      "pinned_blob": "ff1211a9f7fe853b2d0d784ac0978e529a01b5ea",
+      "proof_head_blob": "ff1211a9f7fe853b2d0d784ac0978e529a01b5ea",
+      "ci_merge_blob": "ff1211a9f7fe853b2d0d784ac0978e529a01b5ea",
+      "all_equal": true
+    },
+    "lean-toolchain": {
+      "pinned_blob": "025e59548e48cf71f2744154e2890beefe30a258",
+      "proof_head_blob": "025e59548e48cf71f2744154e2890beefe30a258",
+      "ci_merge_blob": "025e59548e48cf71f2744154e2890beefe30a258",
+      "all_equal": true
+    },
+    "lake-manifest.json": {
+      "pinned_blob": "7f95ee71abeba821317bb90812b504097b2abc7e",
+      "proof_head_blob": "7f95ee71abeba821317bb90812b504097b2abc7e",
+      "ci_merge_blob": "7f95ee71abeba821317bb90812b504097b2abc7e",
+      "all_equal": true
+    },
+    "lakefile.toml": {
+      "pinned_blob": "c6e769fa61d84864a7f35ce9f0f49bbaa531c30d",
+      "proof_head_blob": "c6e769fa61d84864a7f35ce9f0f49bbaa531c30d",
+      "ci_merge_blob": "c6e769fa61d84864a7f35ce9f0f49bbaa531c30d",
+      "all_equal": true
+    }
+  },
+  "external_imports": [
+    "Mathlib",
+    "Mathlib.Algebra.Group.Fin.Basic",
+    "Mathlib.Combinatorics.Colex",
+    "Mathlib.Combinatorics.SimpleGraph.Basic",
+    "Mathlib.Data.Fin.Basic",
+    "Mathlib.Data.Fin.Rev",
+    "Mathlib.Data.Finset.Powerset",
+    "Mathlib.Data.Finset.Prod",
+    "Mathlib.Data.Fintype.Fin",
+    "Mathlib.Data.Fintype.Prod",
+    "Mathlib.Data.List.Sort",
+    "Mathlib.Data.Nat.Bitwise",
+    "Mathlib.Data.Nat.Digits.Lemmas",
+    "Mathlib.Tactic.IntervalCases"
+  ]
+}

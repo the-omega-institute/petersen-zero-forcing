@@ -4,9 +4,9 @@
 Arnav Krishnan, Haobo Ma, Wenlin Zhang (alphabetical order).
 
 - `main.tex`: self-contained `amsart` source with an inlined `thebibliography`.
-- `arxiv-source.tar.gz`: uploadable source archive; its only member is `main.tex`.
-- `preprint.pdf`: 12-page PDF compiled from a fresh extraction of that archive.
-- `SOURCE-MANIFEST.sha256`: the archived source's SHA-256 digest.
+- `arxiv-source.tar.gz`: uploadable source archive; contains `main.tex` and six ancillary checker/provenance files.
+- `preprint.pdf`: 13-page PDF compiled from a fresh extraction of that archive.
+- `SOURCE-MANIFEST.sha256`: SHA-256 digests of all seven archive members.
 - `build.py`: deterministic source packaging and isolated three-pass compilation.
 - `VERIFICATION.md`: source provenance, mathematical checks, and exact verification scope.
 - `checks/`: the two small k=3 checking programs and compact verification records.
@@ -14,8 +14,10 @@ Arnav Krishnan, Haobo Ma, Wenlin Zhang (alphabetical order).
 The source uses only standard TeX packages: `fontenc`, `lmodern`, `amsmath`,
 `amssymb`, `amsthm`, `booktabs`, `microtype`, and `hyperref`. It needs no figures,
 external inputs, BibTeX/Biber run, custom class, shell escape, or network access.
-The archive intentionally contains no computation data or correspondence;
-the paper links the existing public certificate release and the pinned Lean source.
+The ancillary directory supplies the small C checker, expected output, source
+identity, and Lean provenance records. The large k=4 certificates remain in the
+existing public release; the paper links that release and the pinned Lean source.
+No correspondence is packaged.
 
 ## Compile or rebuild
 
@@ -33,9 +35,10 @@ To regenerate the exact delivery, from the repository root:
 python3 arxiv/build.py
 ```
 
-This requires `pdflatex` and `pdftotext` on PATH. It packages the source, checks
+This requires `pdflatex`, `pdftotext`, and a C compiler (`cc`) on PATH. It packages the source, checks
 the archive's membership and source hash, extracts into a new temporary directory,
-compiles three times there, rejects warnings and bad boxes, and writes the PDF
+compiles and runs the extracted C checker, compiles TeX three times there, rejects
+warnings and bad boxes, and writes the PDF
 and `checks/build-validation.json`. Every computation is sequential. The final
 PDF must also be rendered and visually inspected after substantive edits.
 
@@ -72,3 +75,11 @@ and PDFLaTeX as the engine. The date in this draft is 14 October 2026. No journa
 format or venue commitment has been imposed; ADAM and DAM remain the discussed
 options. See `../SUMMARY.md` for Arnav's remaining editorial and submission choices.
 This local branch has not been pushed or submitted.
+
+## Referee revision
+
+See `../CHANGES-referee.md` for the item-by-item disposition and
+`checks/bibliography-validation.md` for actual-source checks. A fresh replay of
+the released k=4 archive passed all 100 DRAT certificates. The final-theorem
+Lean axiom-output record remains unavailable and is explicitly identified as
+open; no new Lean build or axiom audit is claimed.

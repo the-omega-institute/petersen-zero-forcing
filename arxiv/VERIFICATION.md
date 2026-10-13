@@ -1,8 +1,8 @@
 # Verification and provenance
 
 Prepared 14 October 2026. These records distinguish fresh finite checks from
-previously completed DRAT and Lean verification. All task computations ran
-sequentially; no Lean or Lake executable was launched.
+fresh revision-stage DRAT replay and archived Lean CI evidence. All task
+computations ran sequentially; no Lean or Lake executable was launched.
 
 ## Source and attribution checks
 
@@ -15,7 +15,8 @@ The 237 original package-manifest entries all match their recorded hashes when
 its `README.md` is mapped to the checkout's `PACKAGE-README.md`. The historical
 manifest is preserved unchanged.
 
-The following mathematical sources were inspected:
+The following initial manuscript sources were inspected (the referee revision
+adds the earlier sources documented in `checks/bibliography-validation.md`):
 
 - The repository's `notes/k4-note-v2.tex`, the 8 October v2 note and its
   CHANGES/VERIFICATION records, and the 7 October research notes.
@@ -23,8 +24,8 @@ The following mathematical sources were inspected:
   the preprint rather than cited as an inaccessible private note.
 - Krishnan's [arXiv:2607.19412v1](https://arxiv.org/abs/2607.19412v1), both PDF
   and downloaded TeX source. Proposition 4 gives the eight-vertex upper bound
-  for n>=9; Conjecture 5 states equality for n>=13; Table 1 supplies the prior
-  small values. Section 5 asks about k>=4 without a separate k=4 conjecture.
+  for n>=9; Conjecture 5 states equality for n>=13; Table 1 reports the small values; the referee revision additionally credits
+  Bjorkman et al. for n=7..11. Section 5 asks about k>=4 without a separate k=4 conjecture.
 - Rashidi, Shajareh Poursalavati, and Tavakkoli, Theorem 2.2, in the primary
   2020 paper, for the general bound 2k+2. The preprint gives its own complete
   legal forcing sequence for k=4.
@@ -89,8 +90,9 @@ matches the GitHub asset digest:
 
 The complete archived run took 1,174.499 seconds and ends in `PASS ALL`.
 All 100 bundled per-case logs were read and contain the exact `s VERIFIED` line.
-The underlying mathematical inputs and code match the package hashes. No fresh
-DRAT search or full DRAT replay was performed for this manuscript.
+The underlying mathematical inputs and code match the package hashes. The initial manuscript reused these records. The referee revision freshly
+replayed the complete released archive, as detailed below; no SAT search was
+regenerated.
 
 To repeat that complete verification, extract the release into an empty working
 directory and run:
@@ -121,33 +123,59 @@ under the forcing rule. The source includes the general first-forcers theorem,
 the n=13 fort argument, and the explicit upper bound, and imports the complete
 ten-vertex boundary proof and finite checking modules.
 
-The originating revision `d0e27e959c167a5062b840f1ca34846969252065` has the
-successful historical build:
+The actual CI record is run 36224198057, job 108355461972 (`push / current`):
 
-<https://github.com/the-omega-institute/trureturing/actions/runs/36224198057/job/108355019287>
+<https://github.com/the-omega-institute/trureturing/actions/runs/36224198057/job/108355461972>
 
-Its success was rechecked through GitHub, and the historical run log was read.
-The GeneralizedPetersen graph modules have no changes between that proof revision
-and the cited source revision. The pinned toolchain is Lean 4.33.0; Mathlib is
+It records `make current SEED_EXPORT=deferred`, a Lean-report stage, and completion
+with exit zero. The checked merge was `5c70227110e9a197921571e05bca5b4fe2668aa7`,
+with originating proof head `d0e27e959c167a5062b840f1ca34846969252065`.
+The earlier link to job 108355019287 identified the tooling-build job instead.
+
+`checks/lean-source-correspondence.json` records identical Git blob IDs for all
+42 project modules in the final theorem's transitive import closure, plus the
+three toolchain/dependency/Lake configuration files, at the proof head, CI merge,
+and cited revision. Lean is 4.33.0 and Mathlib is
 `db584cd6d46c92f209a44c0f1c829460d327499d` (v4.33.0).
-This is reuse of existing formal verification, not a new Lean build or new axiom
-audit. The paper makes no Lean-verification claim for k=4 or the k=3 small-value
-table below n=13. The k=4 formalization remains future work.
+Relevant historical log lines are in `checks/lean-historical-current-excerpt.log`.
+This source-identity audit does not substitute for a rebuild or transitive axiom
+audit. No archived final-theorem `#print axioms` output was found; that request
+remains open and is explicitly disclosed in the paper. `checks/lean-provenance.md`
+gives the exact query and command. No Lean or Lake executable was launched.
+The paper makes no Lean-verification claim for k=4 or the k=3 table below n=13.
+
+## Fresh released-archive verification for the referee revision
+
+A new temporary extraction of the exact released ZIP (digest above) passed
+`./verify_all --log-dir ../verification-logs`, including manifest checking,
+all 100 regenerated CNF byte comparisons, semantic/fort/forcing/deletion checks,
+checker compilation, proof-file hash checks, and all 100 proof replays. Each raw
+checker output has the exact line `s VERIFIED`. The monitored invocation took 484.808 seconds (the driver reports 483.971 seconds).
+
+The driver output is `checks/k4-referee-verify-all.log`; all raw outputs are
+concatenated with case names in `checks/k4-referee-drat.log`.
+`checks/k4-referee-validation.json` records the ZIP identity, original per-case
+log hashes, combined log hash, completion, and resource measurements.
+The sampled peak RSS of the verification process tree was 175,947,776 bytes,
+with a watchdog threshold of 1,850,000,000 bytes; it was not triggered.
+One substantive computation ran at a time, with no agents or parallel workers.
 
 ## Exact source archive and PDF
 
 `build.py` first records the source digest and creates `arxiv-source.tar.gz` with
-exactly one member, `main.tex`. It then extracts the actual archive into an empty
+`main.tex` and six ancillary files: the C checker, expected output, checker
+provenance, and three Lean provenance records. It then extracts the actual archive into an empty
 temporary directory and compiles three times with PDFLaTeX, shell escape disabled.
-It checks the archive bytes against the intended source, rejects final log warnings,
+It checks every archive member against its intended bytes, compiles and runs
+the extracted C checker against its exact expected output, rejects final TeX log warnings,
 overfull/underfull boxes, missing glyphs, and unresolved references, and checks
 that no source input was read from the repository directory.
 
-The final document is 12 pages. All 12 final rendered pages were visually inspected;
+The final document is 13 pages. All 13 final rendered pages were visually inspected;
 tables, boundary formulas, theorem statements, the complete forcing sequences,
 bibliography, affiliations, and ORCID links are legible and unclipped. All fonts
 are embedded Type 1 fonts. There are no external figures, bibliography files,
 custom classes, or nonstandard packages. The final build's measured peak child
-RSS was 33,308,672 bytes. `checks/build-validation.json` records exact final
-source/archive/PDF hashes and compiler identity; `SOURCE-MANIFEST.sha256` records
-the single archive member's hash.
+RSS was 58,638,336 bytes. `checks/build-validation.json` records exact final
+source/archive/PDF hashes, checker-output comparison, and compiler identity; `SOURCE-MANIFEST.sha256` records
+all seven archive members' hashes.

@@ -41,7 +41,7 @@ the first forcing sources: ten vertices have boundary at least eight in
 $P(n,3)$ for $n\ge14$, and sixteen vertices have boundary at least ten in
 $P(n,4)$ for $n\ge20$. Deletion within an empty column interval reduces
 these assertions to finite checks, and forts settle the remaining cases.
-The $k=3$ theorem has a Lean~4 formalization; the $k=4$ proof uses 89
+The $k=3$ stabilization theorem has a Lean~4 formalization; the $k=4$ proof uses 89
 boundary formulas and 11 fort formulas with separately checked DRAT
 certificates, together with explicit forcing sequences.
 \end{abstract}
@@ -61,9 +61,10 @@ $u_i,v_i$, indexed by $i\in\mathbb Z/n\mathbb Z$, and edges
  u_i u_{i+1},\qquad u_i v_i,\qquad v_i v_{i+k}.
 \]
 Thus $P(n,k)$ is simple and cubic. We call $\{u_i,v_i\}$ column $i$.
-Rashidi, Shajareh Poursalavati, and Tavakkoli
-\cite[Theorem~2.2]{RSPT} established the general upper bound
-$\ZF(P(n,k))\le2k+2$. Their asserted equality
+Alameda et al.\ \cite[Theorem~2.2]{Alameda} proved the general upper
+bound $\ZF(P(n,k))\le2k+2$ in 2018. Rashidi, Shajareh Poursalavati,
+and Tavakkoli \cite[Theorem~2.2 and Remark~2.4]{RSPT} gave another
+proof in 2020 and acknowledged the earlier result. Their asserted equality
 $\ZF(P(n,3))=8$ for $n\ge12$ was corrected by Krishnan
 \cite{Krishnan}, who proved $\ZF(P(12,3))=7$, identified the gap in
 the lower-bound argument, and computed the values through $n=20$.
@@ -91,8 +92,10 @@ and
 In particular, $13$ and $18$ are the least eventual stabilization thresholds.
 \end{theorem}
 
-The small $k=3$ values agree with, and are already reported in,
-\cite[Table~1]{Krishnan}. The new lower-bound argument is uniform in
+For $7\le n\le11$, the small $k=3$ values were reported by Bjorkman
+et al.\ \cite[Proposition~4.5 and Table~1, $\ell=0$]{Bjorkman}.
+Krishnan \cite[Table~1]{Krishnan} reports these values together with
+his correction $\ZF(P(12,3))=7$. The new lower-bound argument is uniform in
 $n$: it converts a forcing set into a vertex set with small external
 boundary, then reduces the possible column configurations to finitely
 many cases. For $k=3$ these are gap words and layer assignments; for
@@ -124,6 +127,9 @@ Hence $\bd X\subseteq B\setminus X$ and
 $\card{\bd X}\le\card B-\card X=\card S$.
 \end{proof}
 
+We use the fort terminology credited to Fast and Hicks \cite{FH}
+by Brimkov, Fast, and Hicks \cite[Section~2]{BFH}, and the latter
+paper's fort-cover characterization \cite[Theorem~8]{BFH}.
 A nonempty set $F\subseteq V(G)$ is a \emph{fort} if every vertex outside
 $F$ has either zero or at least two neighbors in $F$.
 Every zero forcing set meets every fort. Indeed, the first force into a
@@ -179,8 +185,8 @@ The two sides have equal cardinality; hence $\cl(S)$ is rotation
 invariant. It contains every outer vertex and therefore every inner
 vertex by the spoke rule. This proves $\ZF(P(n,3))\le8$.
 
-For $k=4$, an explicit instance of the general upper-bound construction
-starts from $S=\{u_0,\ldots,u_9\}$ when $n\ge11$. First perform
+For $k=4$, an explicit instance of the construction in
+\cite[Theorem~2.2]{RSPT} starts from $S=\{u_0,\ldots,u_9\}$ when $n\ge11$. First perform
 \[
  u_i\longrightarrow v_i\ (1\le i\le8),\qquad
  v_4\longrightarrow v_0,\qquad v_5\longrightarrow v_9.
@@ -433,6 +439,11 @@ by at-most-sixteen on the positive literals and at-most-$(2n-16)$ on
 their negatives, with distinct auxiliary variables.
 
 \subsection{The 11 fort formulas}
+The general fort-cover formulation and its strengthening by a necessary
+initial-force neighborhood condition are due to Brimkov, Fast, and Hicks
+\cite[Theorem~8 and Section~4.3]{BFH}. Here we specialize this method
+to $P(n,4)$, using explicit stored forts, four symmetry representatives,
+and independently checked unsatisfiability certificates.
 For $9\le n\le19$, let $b$ be one less than the asserted zero forcing
 number. A Boolean variable $s_w$ records a seed; impose
 $\sum_w s_w\le b$. Each stored nonempty fort $F$ adds the clause
@@ -452,8 +463,10 @@ Thus they exclude the proposed smaller forcing sets, including all
 sets of size at most nine for $n=18,19$.
 
 \section{Small values and sharpness}\label{sec:small}
-The $k=3$ values for $7\le n\le12$ in Theorem~\ref{thm:main} are
-Krishnan's \cite[Table~1]{Krishnan}. They can be reproduced by enumerating
+The $k=3$ values for $7\le n\le11$ in Theorem~\ref{thm:main} occur
+in Bjorkman et al.\ \cite[Proposition~4.5 and Table~1]{Bjorkman};
+the value at $n=12$ is Krishnan's correction \cite[Table~1]{Krishnan}.
+They can be reproduced by enumerating
 all sets of one less than the stated size and computing their closures;
 none forces. Witnesses of the stated size are
 \[
@@ -497,8 +510,21 @@ $\ZF(P(17,4))=9$, neither stabilization threshold can be lowered.
 The $k=3$ finite checks enumerate precisely the objects in
 Tables~\ref{tab:gaps} and \ref{tab:supports}, verify the exceptional
 root-to-support reductions, and compute the small closures. A standalone
-C99 checker is supplied in the repository. These calculations use no
-SAT solver and were rerun for this manuscript.
+C99 checker is included as \texttt{anc/check\_k3.c} in the arXiv source
+archive. It is byte-identical to \texttt{arxiv/checks/check\_k3.c} at
+repository revision \texttt{1185c86}; \texttt{anc/checker-provenance.json}
+records the full revision and SHA-256 digest. From the extracted archive,
+run
+\begin{quote}\small
+\verb|cc -O2 -std=c99 -Wall -Wextra \|\\
+\verb|  anc/check_k3.c -o check_k3|\\
+\verb|./check_k3|
+\end{quote}
+The output, also archived as \texttt{anc/k3-check.log}, reports
+6,716,830 bounded gap words, 22 long-gap base words, 2,972 exceptional
+layer assignments, and the small-value checks for $7\le n\le13$,
+ending with \texttt{PASS ALL k3 finite predicates and small values}.
+These calculations use no SAT solver and were rerun for this manuscript.
 
 For $k=4$, the proof package \cite{Artifacts} supplies all 100 CNFs,
 33,396 nonempty forts, 22 complete forcing witnesses for $9\le n\le30$,
@@ -517,8 +543,10 @@ successful check of all 100 certificates. Preparing this manuscript
 included fresh CNF regeneration and byte comparison, all semantic and
 forcing checks, 86,112 deletion-offset checks, and 21,844 exhaustive
 layer assignments for the deletion map. The infinite deletion statement
-is proved in Lemma~\ref{lem:delete}. The archived DRAT verification is
-reused here; these certificates were not rerun for this manuscript.
+is proved in Lemma~\ref{lem:delete}. The initial manuscript reused the archived DRAT run. For this revision,
+we extracted the released archive afresh and ran \texttt{verify\_all};
+all 100 certificates passed, each with the exact checker output
+\texttt{s VERIFIED}. This replay required no new SAT search.
 
 \subsection{Lean formalization}
 The $k=3$ development in \texttt{trureturing} \cite{LeanSource} formalizes
@@ -538,13 +566,31 @@ The theorem \texttt{ZeroForcingThree.result} states
  \forall n\in\mathbb N,\quad 13\le n\ \Longrightarrow\
  \texttt{zeroForcingNumber}\,(\texttt{gp}\ n\ 3)=8.
 \]
-The source is pinned to the revision linked in \cite{LeanSource}, using
-Lean~4.33.0 and its pinned Mathlib dependency. The originating proof
-revision has a successful archived build; the pertinent graph modules
-are unchanged at the linked revision. No new Lean build was performed
-for this manuscript. The $k=4$ theorem is established by the mathematical
-reduction and DRAT-certified finite checks above; a Lean formalization
-of that theorem remains to be completed.
+The source revision in \cite{LeanSource} pins Lean~4.33.0 and Mathlib
+revision \texttt{db584cd6} (full revision in its
+\href{https://github.com/the-omega-institute/trureturing/blob/7ee4c64c220445cb8c8a3c304466dc47d39522a3/lake-manifest.json}{\texttt{lake-manifest.json}}).
+The archived CI record is
+\href{https://github.com/the-omega-institute/trureturing/actions/runs/36224198057/job/108355461972}{run 36224198057, job 108355461972 (\texttt{push / current})}.
+It records \texttt{make current SEED\_EXPORT=deferred}, including the
+Lean-report stage, completing with exit zero on 26 September 2026.
+The job checked merge revision \texttt{5c702271}, whose proof head was
+\texttt{d0e27e95}. A recursive import audit gives identical Git blob
+IDs for all 42 project modules in the final theorem's import closure,
+and for \texttt{lean-toolchain}, \texttt{lake-manifest.json}, and
+\texttt{lakefile.toml}, at those two revisions and the cited revision
+\texttt{7ee4c64c}. The full revisions, per-file identities, external
+imports, and relevant log excerpt accompany the source archive.
+
+No new Lean build or transitive axiom audit was performed for this
+manuscript. The available archived log contains no output of
+\texttt{\#print axioms} for the final theorem; accordingly we do not
+claim an audited axiom list. The exact query to obtain that record is
+provided in \texttt{anc/lean-provenance.md}. The supplied formalization
+covers the $k=3$ stabilization statement for $n\ge13$. The $k=3$
+small-value table for $n<13$ is verified by the separate finite
+computations above. The $k=4$ theorem is established by the mathematical
+reduction and DRAT-certified finite checks; its Lean formalization
+remains to be completed.
 
 \subsection{Data and code availability}
 The finite data, generators, checking code, and verification documentation
@@ -564,10 +610,13 @@ the manifest, regenerates the formulas, audits their semantics and
 forcing witnesses, builds DRAT-trim, and requires \texttt{s VERIFIED}
 from each of the 100 proof checks. The Git checkout omits the large
 DRAT files; the complete command is intended for the released package.
-The Lean source and its dependencies are linked directly in
-\cite{LeanSource}. Source revisions, hashes, reproduction commands,
-and the distinction between fresh checks and archived evidence are
-recorded with the manuscript.
+The standalone $k=3$ checker and its expected output are included in
+the ancillary directory of this paper's source archive, with the
+revision and digest specified in Section~7.1. The Lean source and its
+dependencies are linked directly in \cite{LeanSource}; its source
+correspondence and archived CI evidence are included in the same
+ancillary directory. The source archive supplies the revision-identified checker without
+requiring a separate repository checkout.
 
 \begin{remark}[Structural lower bound]
 A structural proof of the $k=4$ lower bound that replaces or substantially
@@ -656,7 +705,32 @@ u_{14}\to u_{15}\quad u_{16}\to v_{16}\quad v_{3}\to v_{7}\quad v_{7}\to v_{11}\
 \end{gathered}\]
 
 \clearpage
-\begin{thebibliography}{9}
+\begin{thebibliography}{10}
+\bibitem{Alameda}
+J.~S.~Alameda, E.~Curl, A.~Grez, L.~Hogben, O.~Kingston, A.~Schulte,
+D.~Young, and M.~Young, \emph{Families of graphs with maximum nullity
+equal to zero forcing number}, Special Matrices \textbf{6} (2018), 56--67.
+\url{https://doi.org/10.1515/spma-2018-0006}.
+
+\bibitem{Bjorkman}
+B.~Bjorkman, L.~Cao, F.~Kenter, R.~Moruzzi Jr., C.~Reinhart, and
+V.~Vasilevska, \emph{Leaky forcing: Extending zero forcing results to a
+fault-tolerant setting}, arXiv:2508.02564v1 (2025).
+\url{https://arxiv.org/abs/2508.02564v1}.
+
+\bibitem{BFH}
+B.~Brimkov, C.~C.~Fast, and I.~V.~Hicks, \emph{Computational approaches
+for zero forcing and related problems}, European J.~Oper.~Res.
+\textbf{273} (2019), 889--903.
+\url{https://doi.org/10.1016/j.ejor.2018.09.030}.
+Preprint: \url{https://arxiv.org/abs/1704.02065v3}.
+
+\bibitem{FH}
+C.~C.~Fast and I.~V.~Hicks, \emph{Effects of vertex degrees on the
+zero-forcing number and propagation time of a graph}, Discrete Appl.~Math.
+\textbf{250} (2018), 215--226.
+\url{https://doi.org/10.1016/j.dam.2018.05.002}.
+
 \bibitem{Krishnan}
 A.~Krishnan, \emph{A correction to the Zero Forcing Number of the
 Generalized Petersen Graphs $P(n,3)$}, arXiv:2607.19412v1 (2026).
