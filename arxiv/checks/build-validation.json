@@ -1,0 +1,17 @@
+{
+  "archive_members": [
+    "main.tex"
+  ],
+  "main_tex_sha256": "cd694ddbdd54b3bb79a69397e7d6036613ea768c1f57010e1ef2d22e10d47cd9",
+  "archive_sha256": "bb7eada62ddb10ed9f91b5a92cb4625f774e57071f6b75f934be59b36e5c6375",
+  "pdf_sha256": "4e357005e2c96506f22436a6ee70d7992becc4ba6f2658ca9f42c77fe40f89f0",
+  "pdf_text_sha256": "8a3986701bb67c209dfe4105555eb5f97457056a79f8f9d13f15c8eb13d46529",
+  "pages": 12,
+  "pdflatex_passes": 3,
+  "final_log_warnings_or_bad_boxes": [],
+  "isolated_extraction_compiled": true,
+  "shell_escape": false,
+  "parallel_jobs": 1,
+  "peak_child_rss_bytes": 33308672,
+  "engine": "pdfTeX 3.141592653-2.6-1.40.29 (TeX Live 2026)"
+}

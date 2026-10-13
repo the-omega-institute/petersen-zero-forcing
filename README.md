@@ -1,6 +1,10 @@
-# Zero forcing in generalized Petersen graphs P(n,4)
+# Zero forcing in generalized Petersen graphs P(n,3) and P(n,4)
 
-Working repository for the collaboration with Arnav Krishnan on the zero forcing number of P(n,4).
+Joint work by Arnav Krishnan, Haobo Ma, and Wenlin Zhang.
+
+The combined preprint and tested arXiv source archive are in [`arxiv/`](arxiv/README.md).
+See [`SUMMARY.md`](SUMMARY.md) for its contents, verification, and submission handoff.
+The preprint proves Z(P(n,3)) = 8 for n >= 13 and Z(P(n,4)) = 10 for n >= 18, both sharp.
 
 Result (computer-assisted): Z(P(n,4)) = 10 for every n >= 18, and 18 is sharp; exact values for 9 <= n <= 17 are
 6, 6, 7, 6, 8, 8, 9, 8, 9. See `notes/k4-note-v2.pdf`.

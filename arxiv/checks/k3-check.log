@@ -1,0 +1,16 @@
+PASS k3 n=7 Z=6 lower_candidates=2002 witness=u0 u1 u2 u3 u4 u5
+PASS k3 n=8 Z=6 lower_candidates=4368 witness=u0 u1 u2 u3 u4 u5
+PASS k3 n=9 Z=6 lower_candidates=8568 witness=u1 u2 u3 u4 u5 v0
+PASS k3 n=10 Z=8 lower_candidates=77520 witness=u0 u1 u2 u3 u4 u5 u6 u7
+PASS k3 n=11 Z=7 lower_candidates=74613 witness=u0 u1 u2 u3 u4 u5 u6
+PASS k3 n=12 Z=7 lower_candidates=134596 witness=u0 u1 u2 u3 u4 u5 u6
+PASS k3 n=13 Z=8 lower_candidates=657800 witness=u0 u1 u2 u3 u4 u5 u6 u7
+PASS gaps c=5 words=15550 high=0 long_base=15
+PASS gaps c=6 words=115939 high=6 long_base=6
+PASS gaps c=7 words=821827 high=14 long_base=1
+PASS gaps c=8 words=5763514 high=8 long_base=0
+PASS exceptional support c=6 labels=60 min_boundary=8
+PASS exceptional support c=7 labels=560 min_boundary=8
+PASS exceptional support c=7 labels=560 min_boundary=8
+PASS exceptional support c=8 labels=1792 min_boundary=8
+PASS ALL k3 finite predicates and small values

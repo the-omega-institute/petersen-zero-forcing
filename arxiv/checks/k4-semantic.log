@@ -1,0 +1,3 @@
+PASS semantic: 89 boundary CNFs, 11 fort CNFs, 33396 nonempty forts
+PASS forcing: 22 complete witnesses; uniform construction n=11..108
+PASS deletion: 86112 offset checks and 21844 exhaustive layer assignments

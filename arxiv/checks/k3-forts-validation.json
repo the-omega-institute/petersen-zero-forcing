@@ -1,0 +1,49 @@
+{
+  "revision": "7ee4c64c220445cb8c8a3c304466dc47d39522a3",
+  "total_rows": 43890,
+  "lean_invoked": false,
+  "families": [
+    {
+      "file": "D5/S3/Combinatorics/GeneralizedPetersen/ZeroForcingThreeFortData1.lean",
+      "sha256": "4cdf033855664587a7b7510d5bd75ff00619888389d0582d2e01a1c039709aef",
+      "candidates": 7315,
+      "all_forts_valid": true,
+      "complete_anchor_coverage": true
+    },
+    {
+      "file": "D5/S3/Combinatorics/GeneralizedPetersen/ZeroForcingThreeFortData2.lean",
+      "sha256": "ec47d1aff4007bae6aee8ae491e2ce54eec1666e1a4f4672d005d0ebb1863ee3",
+      "candidates": 7315,
+      "all_forts_valid": true,
+      "complete_anchor_coverage": true
+    },
+    {
+      "file": "D5/S3/Combinatorics/GeneralizedPetersen/ZeroForcingThreeFortData3.lean",
+      "sha256": "d297e4ec1eba3f9f93ac5834c8d322d73ee48007e3598dcb11782726e582d759",
+      "candidates": 7315,
+      "all_forts_valid": true,
+      "complete_anchor_coverage": true
+    },
+    {
+      "file": "D5/S3/Combinatorics/GeneralizedPetersen/ZeroForcingThreeFortData4.lean",
+      "sha256": "4cd2fbc037a8f8d1ff9410e850dc70c0e301d1c8cceb5f07329dd870df9abcc8",
+      "candidates": 7315,
+      "all_forts_valid": true,
+      "complete_anchor_coverage": true
+    },
+    {
+      "file": "D5/S3/Combinatorics/GeneralizedPetersen/ZeroForcingThreeFortData5.lean",
+      "sha256": "86008ddba970bc8dbe4fa6e3d7b0a34587169fac843f7e677d3666459655e30a",
+      "candidates": 7315,
+      "all_forts_valid": true,
+      "complete_anchor_coverage": true
+    },
+    {
+      "file": "D5/S3/Combinatorics/GeneralizedPetersen/ZeroForcingThreeFortData6.lean",
+      "sha256": "7ea7015560d4308f1134ca5f245b91562b5210c84d7713cf105711f91f044818",
+      "candidates": 7315,
+      "all_forts_valid": true,
+      "complete_anchor_coverage": true
+    }
+  ]
+}

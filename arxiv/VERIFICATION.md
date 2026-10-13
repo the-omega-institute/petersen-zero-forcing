@@ -1,0 +1,153 @@
+# Verification and provenance
+
+Prepared 14 October 2026. These records distinguish fresh finite checks from
+previously completed DRAT and Lean verification. All task computations ran
+sequentially; no Lean or Lake executable was launched.
+
+## Source and attribution checks
+
+The full joint repository at base commit `19f4e3e` was inventoried: 241 regular
+payload files, 24,800,761 bytes, excluding `.git`. Manuscript, documentation,
+generators, semantic checker, producing scripts, sequential-counter source,
+bundled DRAT checker, licenses, data formats, and verification records were
+read; all CNFs, forts, and forcing data were parsed by the semantic audit.
+The 237 original package-manifest entries all match their recorded hashes when
+its `README.md` is mapped to the checkout's `PACKAGE-README.md`. The historical
+manifest is preserved unchanged.
+
+The following mathematical sources were inspected:
+
+- The repository's `notes/k4-note-v2.tex`, the 8 October v2 note and its
+  CHANGES/VERIFICATION records, and the 7 October research notes.
+- The 6 October k=3 proof note and its verification record, consolidated into
+  the preprint rather than cited as an inaccessible private note.
+- Krishnan's [arXiv:2607.19412v1](https://arxiv.org/abs/2607.19412v1), both PDF
+  and downloaded TeX source. Proposition 4 gives the eight-vertex upper bound
+  for n>=9; Conjecture 5 states equality for n>=13; Table 1 supplies the prior
+  small values. Section 5 asks about k>=4 without a separate k=4 conjecture.
+- Rashidi, Shajareh Poursalavati, and Tavakkoli, Theorem 2.2, in the primary
+  2020 paper, for the general bound 2k+2. The preprint gives its own complete
+  legal forcing sequence for k=4.
+
+Krishnan's downloaded arXiv TeX declares exactly:
+
+```tex
+\author{Arnav Krishnan}
+\email{arnav.s.krishnan@gmail.com}
+```
+
+It has no `\address` or institutional affiliation. The preprint preserves that
+absence and his published email; it does not invent an institution or title.
+Ma's and Zhang's affiliations and ORCIDs are those specified for this task.
+
+The original k=4 notes contain no dedicated AI-use declaration. The new statement
+acknowledges substantive assistance in mathematical exploration, computational
+code, Lean development, and manuscript drafting, consistent with the documented
+AI-assisted work; it does not name unverified model versions, reduce the work
+to proofreading, or assert that coauthor approval has already occurred.
+
+## Fresh finite checks
+
+- `checks/check_k3.c`, compiled with `cc -O2 -std=c99 -Wall -Wextra`, passes all
+  6,716,830 bounded gap words, 22 rooted long-gap base words, and 2,972 exceptional
+  layer assignments. It verifies the six exceptional roots' dihedral reduction
+  to the four displayed supports.
+- The same C program exhausts every set of size Z-1 for 7<=n<=13 and checks a
+  size-Z witness. The last case checks all 657,800 seven-vertex sets of P(13,3).
+  Output (with trailing spaces removed) is `checks/k3-check.log`.
+- `checks/check_k3_forts.py` checks all six pinned Lean data files: 7,315 distinct
+  candidates per anchor, exactly the expected candidate sets, disjointness,
+  nonemptiness, and the fort property of every row. All 43,890 rows pass.
+  File hashes and results are in `checks/k3-forts-validation.json`.
+- `generate.py` freshly regenerates all 89 boundary and 11 fort CNFs, each of
+  which is byte-identical to the archived CNF.
+- `semantic_check.py` passes all 100 encodings, 33,396 nonempty forts, and 22
+  complete forcing witnesses; also the uniform construction for n=11..108,
+  the stated n=19 boundary counterexample, 86,112 deletion-offset checks, and
+  21,844 exhaustive layer assignments. Output is `checks/k4-semantic.log`.
+- Every arrow in the nine printed Appendix A sequences was parsed and compared
+  in order with the corresponding checked JSON trace; all match exactly.
+
+The measured maximum RSS of these computational runs was 62,914,560 bytes
+(60 MiB, the k=4 semantic audit), below the requested 2 GB. The C enumeration
+used 1,392,640 bytes; the fort-data audit used 26,558,464 bytes. One computation
+ran at a time; no agents or parallel workers were used.
+
+## Archived k=4 DRAT evidence
+
+The existing repository and its `v2-full` release were confirmed public.
+The release asset is:
+
+<https://github.com/the-omega-institute/petersen-zero-forcing/releases/download/v2-full/krishnan-k4-v2-full.zip>
+
+Its published size is 388,292,625 bytes. The local copy of that exact release
+matches the GitHub asset digest:
+
+```text
+230209fec1e20eddfc3c69ddd11989eef60ef9454332b6a7394d9999be8ae146
+```
+
+The complete archived run took 1,174.499 seconds and ends in `PASS ALL`.
+All 100 bundled per-case logs were read and contain the exact `s VERIFIED` line.
+The underlying mathematical inputs and code match the package hashes. No fresh
+DRAT search or full DRAT replay was performed for this manuscript.
+
+To repeat that complete verification, extract the release into an empty working
+directory and run:
+
+```sh
+cd krishnan-k4-v2-full/package
+./verify_all --log-dir ../verification-logs
+```
+
+This checks the actual proofs, not just their historical receipts. It uses the
+pinned DRAT-trim source revision `2e3b2dc0ecf938addbd779d42877b6ed69d9a985`.
+Its source SHA-256 is
+`d834b649f437e091597f5347f259b9f681087f89ca0844d0cee250a1a1a0c2ee`.
+Generation used CaDiCaL 1.9.5 via python-sat 1.9.dev15. Full version metadata,
+raw proof hashes, source distributions, and licenses are in the released package.
+
+## Archived Lean evidence and formal scope
+
+Entry point:
+
+<https://github.com/the-omega-institute/trureturing/blob/7ee4c64c220445cb8c8a3c304466dc47d39522a3/D5/S3/Combinatorics/GeneralizedPetersen/ZeroForcingThree.lean>
+
+Full theorem namespace:
+`D5.S3.Combinatorics.GeneralizedPetersen.ZeroForcingThree.result`.
+It proves the literal claim `forall n, 13 <= n -> zeroForcingNumber (gp n 3) = 8`.
+The graph uses the two layers on `Bool × Fin n`; `Black` is inductive closure
+under the forcing rule. The source includes the general first-forcers theorem,
+the n=13 fort argument, and the explicit upper bound, and imports the complete
+ten-vertex boundary proof and finite checking modules.
+
+The originating revision `d0e27e959c167a5062b840f1ca34846969252065` has the
+successful historical build:
+
+<https://github.com/the-omega-institute/trureturing/actions/runs/36224198057/job/108355019287>
+
+Its success was rechecked through GitHub, and the historical run log was read.
+The GeneralizedPetersen graph modules have no changes between that proof revision
+and the cited source revision. The pinned toolchain is Lean 4.33.0; Mathlib is
+`db584cd6d46c92f209a44c0f1c829460d327499d` (v4.33.0).
+This is reuse of existing formal verification, not a new Lean build or new axiom
+audit. The paper makes no Lean-verification claim for k=4 or the k=3 small-value
+table below n=13. The k=4 formalization remains future work.
+
+## Exact source archive and PDF
+
+`build.py` first records the source digest and creates `arxiv-source.tar.gz` with
+exactly one member, `main.tex`. It then extracts the actual archive into an empty
+temporary directory and compiles three times with PDFLaTeX, shell escape disabled.
+It checks the archive bytes against the intended source, rejects final log warnings,
+overfull/underfull boxes, missing glyphs, and unresolved references, and checks
+that no source input was read from the repository directory.
+
+The final document is 12 pages. All 12 final rendered pages were visually inspected;
+tables, boundary formulas, theorem statements, the complete forcing sequences,
+bibliography, affiliations, and ORCID links are legible and unclipped. All fonts
+are embedded Type 1 fonts. There are no external figures, bibliography files,
+custom classes, or nonstandard packages. The final build's measured peak child
+RSS was 33,308,672 bytes. `checks/build-validation.json` records exact final
+source/archive/PDF hashes and compiler identity; `SOURCE-MANIFEST.sha256` records
+the single archive member's hash.
